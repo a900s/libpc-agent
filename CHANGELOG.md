@@ -12,3 +12,8 @@
 
 ## 1.0.0
 - 初版：註冊、心跳、白名單遙控、派送
+
+## 1.2.1 — 2026-12-11
+- 校外可直接從 GitHub Releases 檢查／下載更新（不需 public broker）
+- 校內連線時可同步 Hermes 下發的 public_url
+- Release 頁作為更新紀錄
